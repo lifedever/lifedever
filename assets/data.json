@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "user": {
     "login": "lifedever",
     "name": "Lifedever",
@@ -8,51 +8,11 @@
   },
   "totals": {
     "repos": 134,
-    "stars": 1962,
-    "contributions": 3905
+    "stars": 1964,
+    "contributions": 3995
   },
   "calendar": {
     "weeks": [
-      {
-        "firstDay": "2025-12-14",
-        "days": [
-          {
-            "date": "2025-12-14",
-            "n": 0,
-            "wd": 0
-          },
-          {
-            "date": "2025-12-15",
-            "n": 0,
-            "wd": 1
-          },
-          {
-            "date": "2025-12-16",
-            "n": 0,
-            "wd": 2
-          },
-          {
-            "date": "2025-12-17",
-            "n": 0,
-            "wd": 3
-          },
-          {
-            "date": "2025-12-18",
-            "n": 0,
-            "wd": 4
-          },
-          {
-            "date": "2025-12-19",
-            "n": 0,
-            "wd": 5
-          },
-          {
-            "date": "2025-12-20",
-            "n": 6,
-            "wd": 6
-          }
-        ]
-      },
       {
         "firstDay": "2025-12-21",
         "days": [
@@ -2128,18 +2088,28 @@
           },
           {
             "date": "2026-12-19",
-            "n": 0,
+            "n": 79,
             "wd": 6
+          }
+        ]
+      },
+      {
+        "firstDay": "2026-12-20",
+        "days": [
+          {
+            "date": "2026-12-20",
+            "n": 11,
+            "wd": 0
           }
         ]
       }
     ],
-    "from": "2025-12-14",
-    "to": "2026-12-19"
+    "from": "2025-12-21",
+    "to": "2026-12-20"
   },
   "rhythm": {
     "hours": [
-      39,
+      44,
       7,
       3,
       0,
@@ -2162,43 +2132,43 @@
       39,
       52,
       45,
-      61
+      62
     ],
-    "sampled": 1104,
+    "sampled": 1110,
     "peakHour": 16,
     "weekday": [
-      626,
+      637,
       591,
       481,
       573,
       440,
       619,
-      575
+      648
     ],
-    "busiestWeekday": "Sunday",
+    "busiestWeekday": "Saturday",
     "longestStreak": 29,
-    "currentStreak": 17,
-    "activeDays": 231,
-    "totalDays": 371,
+    "currentStreak": 19,
+    "activeDays": 232,
+    "totalDays": 365,
     "bestDay": 107
   },
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 41976735,
-      "pct": 50.5
+      "size": 41976048,
+      "pct": 50.4
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 12558883,
+      "size": 12564482,
       "pct": 15.1
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 11233298,
+      "size": 11232568,
       "pct": 13.5
     },
     {
